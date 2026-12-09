@@ -6,3 +6,7 @@ Sandbox repository for GitHub workflow &amp; achievements
 Initial workflow documentation.
 
 Co-authored update confirmed.
+
+## Quick Release
+
+Direct merge test without waiting for review.
