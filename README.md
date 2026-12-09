@@ -10,3 +10,8 @@ Co-authored update confirmed.
 ## Quick Release
 
 Direct merge test without waiting for review.
+
+## Contributors
+
+- @huyzxr
+- @huydrx
